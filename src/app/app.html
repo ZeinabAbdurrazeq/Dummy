@@ -1,0 +1,42 @@
+<!-- <div class="container-fluid">
+  <div class="row">
+
+    <div class="col-12">
+      <app-header></app-header>
+      <app-hero></app-hero>
+    </div>
+
+    <div class="col-2 main">
+      <app-aside (searchChanged)="searchText = $event" (categoryChanged)="selectedCategoryID = $event"></app-aside>
+    </div>
+
+    <div class="col-10 main">
+      <app-vehicles [searchText]="searchText" [selectedCategoryID]="selectedCategoryID"></app-vehicles>
+    </div>
+
+    <router-outlet></router-outlet>
+
+    <div class="col-12">
+      <app-footer></app-footer>
+    </div>
+
+  </div>
+</div> -->
+
+<div class="container-fluid">
+  <div class="row"> 
+
+    <div class="col-12">
+      <app-header> </app-header>
+      <!-- <app-hero></app-hero> -->
+    </div>
+
+
+    <div class="col-12">
+      <router-outlet></router-outlet>
+    </div>
+
+
+
+  </div>
+</div>
